@@ -1,1 +1,0 @@
-1. mkdir -p ~/projects/ujet
