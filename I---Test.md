@@ -11,3 +11,5 @@ export MACHINE=apalis-imx6
 source ./setup-environment.sh
 bitbake linux-toradex -c patch
 cd tmp/work-shared/apalis-imx6/kernel-source
+
+![](https://www.youtube.com/watch?v=Vbf6-YRxBYg)
