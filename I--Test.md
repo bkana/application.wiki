@@ -9,7 +9,10 @@ export MACHINE=apalis-imx6
 source ./setup-environment.sh
 bitbake linux-toradex -c patch
 cd tmp/work-shared/apalis-imx6/kernel-source
-    mkdir -p ~/projects/ujet
+
+
+
+mkdir -p ~/projects/ujet
 cd ~/projects/ujet
 git clone https://<user>@bitbucket.org/behlingc/boot2qt.git # need to enter password afterwards
 mkdir -p  ~/projects/ujet/apalis-imx6
@@ -19,4 +22,3 @@ export MACHINE=apalis-imx6
 source ./setup-environment.sh
 bitbake linux-toradex -c patch
 cd tmp/work-shared/apalis-imx6/kernel-source
-
