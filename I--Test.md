@@ -1,4 +1,6 @@
 ### Build steps
+_You need a user and access to our Git repository on Github._
+
 > mkdir -p ~/projects/ujet
 cd ~/projects/ujet
 git clone https://<user>@bitbucket.org/behlingc/boot2qt.git # need to enter password afterwards
