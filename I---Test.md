@@ -12,5 +12,6 @@ source ./setup-environment.sh
 bitbake linux-toradex -c patch
 cd tmp/work-shared/apalis-imx6/kernel-source
 
-![](file:///C:/Users/Public/Pictures/Sample%20Pictures/Koala.jpg)
+![](https://github.com/bkana/Cplusplus/commit/316b80debb067b0a0ec5cd7cf4dc7875370491d4)
+
 
